@@ -124,6 +124,7 @@ function App() {
               <th>Name</th>
               <th>City</th>
               <th>Fees</th>
+              <th>Attendance</th>
             </tr>
           </thead>
           <tbody>
@@ -133,6 +134,7 @@ function App() {
                 <td>{student.name}</td>
                 <td>{student.city}</td>
                 <td>{student.fees}</td>
+                <td>{student.attendance ?? student.attendence ?? "Not provided"}</td>
               </tr>
             ))}
           </tbody>
